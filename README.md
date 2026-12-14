@@ -4,7 +4,7 @@ A 2D Breakout arcade game built with C++, OpenGL, GLFW, GLAD, GLM, and CMake.
 
 ## Demo
 
-[![Breakout gameplay demo](assets/thumnail.png)](assets/demo-video.mp4)
+[![Breakout gameplay demo](assets/thumnail.png)](assets/demo-video.webm)
 
 *Click the image to watch the gameplay video.*
 
